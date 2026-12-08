@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="456" viewBox="0 0 1000 456" role="img" aria-label="whoami">
+<style>
+.mono{font:500 16px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.k{fill:#0969da;font-weight:700}
+.v{fill:#1f2328}
+.title{fill:#1a7f37;font-weight:700}
+.rule{fill:#d1d9e0}
+.art{font:700 17px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#0969da}
+.dim{fill:#59636e}
+.prompt{clip-path:inset(0 100% 0 0);animation:type .9s steps(26) forwards .3s}
+.row{opacity:0;animation:in .35s ease forwards}
+.px{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .3s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes type{to{clip-path:inset(0 0 0 0)}}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+</style>
+<rect x="1" y="1" width="998" height="454" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="2"/>
+<path d="M1 13a12 12 0 0 1 12-12h974a12 12 0 0 1 12 12v31H1z" fill="#ffffff"/>
+<line x1="1" y1="44" x2="999" y2="44" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="26" cy="23" r="7" fill="#cf222e" opacity=".85"/><circle cx="50" cy="23" r="7" fill="#9a6700" opacity=".85"/><circle cx="74" cy="23" r="7" fill="#1a7f37" opacity=".85"/>
+<text x="500" y="28" text-anchor="middle" class="mono dim">lakshya0257@github: ~</text>
+<text x="28" y="82" class="mono"><tspan class="prompt"><tspan fill="#1a7f37">➜</tspan><tspan fill="#0969da"> ~ </tspan><tspan class="v">whoami --verbose</tspan></tspan></text>
+<g transform="translate(34 139)">
+<rect class="px" x="0" y="0" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:0.900s"/><rect class="px" x="144" y="0" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:0.935s"/><rect class="px" x="162" y="0" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:0.970s"/><rect class="px" x="180" y="0" width="15" height="15" rx="3" fill="#1a7f37" style="animation-delay:1.005s"/><rect class="px" x="198" y="0" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.040s"/><rect class="px" x="216" y="0" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.075s"/><rect class="px" x="0" y="18" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.110s"/><rect class="px" x="144" y="18" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.145s"/><rect class="px" x="234" y="18" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.180s"/><rect class="px" x="0" y="36" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.215s"/><rect class="px" x="144" y="36" width="15" height="15" rx="3" fill="#1a7f37" style="animation-delay:1.250s"/><rect class="px" x="234" y="36" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.285s"/><rect class="px" x="0" y="54" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.320s"/><rect class="px" x="144" y="54" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.355s"/><rect class="px" x="162" y="54" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.390s"/><rect class="px" x="180" y="54" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.425s"/><rect class="px" x="198" y="54" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.460s"/><rect class="px" x="216" y="54" width="15" height="15" rx="3" fill="#1a7f37" style="animation-delay:1.495s"/><rect class="px" x="0" y="72" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.530s"/><rect class="px" x="144" y="72" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.565s"/><rect class="px" x="234" y="72" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.600s"/><rect class="px" x="0" y="90" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.635s"/><rect class="px" x="144" y="90" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.670s"/><rect class="px" x="234" y="90" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.705s"/><rect class="px" x="0" y="108" width="15" height="15" rx="3" fill="#1a7f37" style="animation-delay:1.740s"/><rect class="px" x="18" y="108" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.775s"/><rect class="px" x="36" y="108" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.810s"/><rect class="px" x="54" y="108" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.845s"/><rect class="px" x="72" y="108" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.880s"/><rect class="px" x="90" y="108" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.915s"/><rect class="px" x="144" y="108" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:1.950s"/><rect class="px" x="162" y="108" width="15" height="15" rx="3" fill="#1a7f37" style="animation-delay:1.985s"/><rect class="px" x="180" y="108" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:2.020s"/><rect class="px" x="198" y="108" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:2.055s"/><rect class="px" x="216" y="108" width="15" height="15" rx="3" fill="#0969da" style="animation-delay:2.090s"/>
+</g>
+<g transform="translate(300 0)">
+<text x="0" y="120" class="mono title row" style="animation-delay:1.40s">lakshya0257@github</text>
+<text x="0" y="147" class="mono rule row" style="animation-delay:1.56s">──────────────────────────────────</text>
+<text x="0" y="174" class="mono row" style="animation-delay:1.72s"><tspan class="k">name</tspan><tspan class="dim">: </tspan><tspan class="v">Lakshya Bhati</tspan></text>
+<text x="0" y="201" class="mono row" style="animation-delay:1.88s"><tspan class="k">location</tspan><tspan class="dim">: </tspan><tspan class="v">Jodhpur, Rajasthan, India</tspan></text>
+<text x="0" y="228" class="mono row" style="animation-delay:2.04s"><tspan class="k">focus</tspan><tspan class="dim">: </tspan><tspan class="v">AI agents · LLM infra · backend</tspan></text>
+<text x="0" y="255" class="mono row" style="animation-delay:2.20s"><tspan class="k">also</tspan><tspan class="dim">: </tspan><tspan class="v">computer vision · Rust · desktop apps</tspan></text>
+<text x="0" y="282" class="mono row" style="animation-delay:2.36s"><tspan class="k">languages</tspan><tspan class="dim">: </tspan><tspan class="v">TypeScript 78% · Python 18% · Dart 2% · JavaScript 1%</tspan></text>
+<text x="0" y="309" class="mono row" style="animation-delay:2.52s"><tspan class="k">repos</tspan><tspan class="dim">: </tspan><tspan class="v">31 public · 43 ★ earned</tspan></text>
+<text x="0" y="336" class="mono row" style="animation-delay:2.68s"><tspan class="k">activity</tspan><tspan class="dim">: </tspan><tspan class="v">1,394 contributions this year</tspan></text>
+<text x="0" y="363" class="mono row" style="animation-delay:2.84s"><tspan class="k">uptime</tspan><tspan class="dim">: </tspan><tspan class="v">4 years, 2 months on GitHub</tspan></text>
+<g class="row" style="animation-delay:3.00s">
+<rect x="0" y="388" width="30" height="18" rx="3" fill="#cf222e"/><rect x="34" y="388" width="30" height="18" rx="3" fill="#9a6700"/><rect x="68" y="388" width="30" height="18" rx="3" fill="#1a7f37"/><rect x="102" y="388" width="30" height="18" rx="3" fill="#0969da"/><rect x="136" y="388" width="30" height="18" rx="3" fill="#8250df"/><rect x="170" y="388" width="30" height="18" rx="3" fill="#59636e"/><rect x="204" y="388" width="30" height="18" rx="3" fill="#1f2328"/>
+</g>
+</g>
+<text x="28" y="434" class="mono"><tspan fill="#1a7f37">➜</tspan><tspan fill="#0969da"> ~ </tspan><tspan class="cursor" fill="#1f2328">▋</tspan></text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="170" viewBox="0 0 480 170" role="img" aria-label="diffwise">
+<style>
+.title{font:700 20px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#58a6ff}
+.body{font:400 14.5px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#7d8590}
+.meta{font:500 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#7d8590}
+.arrow{font:600 18px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#7d8590;animation:nudge 2.4s ease-in-out infinite}
+@keyframes nudge{0%,70%,100%{transform:none}80%{transform:translate(3px,-3px)}}
+</style>
+<rect x="1" y="1" width="478" height="168" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="24" y="42" class="title">diffwise</text>
+<text x="452" y="42" text-anchor="end" class="arrow">↗</text>
+<text x="24" y="72" class="body">Watch any website and get the exact diff when something</text><text x="24" y="93" class="body">changes. Learns page noise and calls an LLM only when it</text><text x="24" y="114" class="body">matters.</text>
+<circle cx="30" cy="146" r="6" fill="#3178c6"/>
+<text x="44" y="151" class="meta">TypeScript</text>
+
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label="things I've built and shipped">
+<style>
+.p{font:700 22px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.c{font:400 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#7d8590}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<rect width="1000" height="56" fill="#0d1117"/>
+<text x="0" y="30" class="p"><tspan fill="#3fb950">➜</tspan><tspan fill="#58a6ff"> ~/projects</tspan><tspan class="cursor" fill="#e6edf3"> ▋</tspan></text>
+<text x="0" y="52" class="c">things I've built and shipped</text>
+</svg>

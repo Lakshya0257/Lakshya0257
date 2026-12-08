@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label="how the last year actually went">
+<style>
+.p{font:700 22px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.c{font:400 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#59636e}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<rect width="1000" height="56" fill="#ffffff"/>
+<text x="0" y="30" class="p"><tspan fill="#1a7f37">➜</tspan><tspan fill="#0969da"> ~/pulse</tspan><tspan class="cursor" fill="#1f2328"> ▋</tspan></text>
+<text x="0" y="52" class="c">how the last year actually went</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Lakshya Bhati">
+<style>
+.name{font:800 64px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328;letter-spacing:-2.5px}
+.diff{font:500 21px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.del{fill:#cf222e}
+.add{fill:#1a7f37}
+.meta{font:500 17px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#59636e}
+.reveal{opacity:0;animation:fade .6s ease forwards}
+.strike{transform-origin:0 0;transform:scaleX(0);animation:grow .5s ease forwards 1.3s}
+.type{clip-path:inset(0 100% 0 0);animation:type 1.6s steps(44) forwards 1.9s}
+.line{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 3.4s ease-in-out infinite 0.4s}
+.dot{offset-path:path('M0 70 H120 l22 -52 l26 92 l18 -60 l14 20 H300 l18 -36 l20 66 l14 -46 l12 16 H520');animation:ride 3.4s ease-in-out infinite 0.4s}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes fade{to{opacity:1}}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes type{to{clip-path:inset(0 0 0 0)}}
+@keyframes draw{0%{stroke-dashoffset:1000}55%{stroke-dashoffset:0}100%{stroke-dashoffset:-1000}}
+@keyframes ride{0%{offset-distance:0%;opacity:1}55%{offset-distance:100%;opacity:1}56%,100%{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+</style>
+<rect width="1000" height="250" fill="#ffffff"/>
+<text x="0" y="78" class="name reveal">Lakshya Bhati</text>
+<g transform="translate(0 122)">
+<g class="reveal" style="animation-delay:.6s"><text x="0" y="0" class="diff del">- writes code that works</text><rect class="strike" x="22" y="-7" width="262" height="2" fill="#cf222e"/></g>
+<g style="animation-delay:1.6s" class="reveal"><text x="0" y="34" class="diff add type">+ builds systems that think, watch and ship</text></g>
+</g>
+<text x="0" y="214" class="meta reveal" style="animation-delay:3.4s">AI agents · LLM infra · backend systems · computer vision<tspan class="cursor" fill="#0969da"> _</tspan></text>
+<g transform="translate(585 18) scale(0.76 1)">
+<path d="M0 70 H120 l22 -52 l26 92 l18 -60 l14 20 H300 l18 -36 l20 66 l14 -46 l12 16 H520" fill="none" stroke="#d1d9e0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="line" pathLength="1000" d="M0 70 H120 l22 -52 l26 92 l18 -60 l14 20 H300 l18 -36 l20 66 l14 -46 l12 16 H520" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="dot" r="6" fill="#0969da"/>
+</g>
+</svg>
